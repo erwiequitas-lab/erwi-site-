@@ -1,0 +1,211 @@
+content:
+  - name: initiatives
+    label: Initiatives
+    type: collection
+    path: content/initiatives
+    operations:
+      create: false
+      rename: false
+    fields:
+      - name: title
+        type: string
+      - name: category
+        type: string
+      - name: summary
+        type: text
+      - name: description
+        type: text
+      - name: status
+        type: string
+      - name: image
+        type: image
+      - name: url
+        type: string
+
+  - name: contact
+    label: Contact
+    type: file
+    path: data/contact.json
+    fields:
+      - name: email
+        type: string
+      - name: instagram
+        type: string
+      - name: facebook
+        type: string
+      - name: youtube
+        type: string
+
+  - name: spanish-content
+    label: Spanish Content
+    type: file
+    path: data/es.json
+    fields:
+      - name: siteName
+        type: string
+      - name: tagline
+        type: string
+      - name: nav
+        type: object
+        fields:
+          - name: home
+            type: string
+          - name: about
+            type: string
+          - name: areas
+            type: string
+          - name: initiatives
+            type: string
+          - name: news
+            type: string
+          - name: resources
+            type: string
+          - name: partners
+            type: string
+          - name: support
+            type: string
+          - name: contact
+            type: string
+      - name: heroEyebrow
+        type: string
+      - name: heroTitle
+        type: string
+      - name: heroText
+        type: string
+      - name: ctaPrimary
+        type: string
+      - name: ctaSecondary
+        type: string
+      - name: aboutTitle
+        type: string
+      - name: aboutText
+        type: string
+      - name: missionTitle
+        type: string
+      - name: missionText
+        type: string
+      - name: areasTitle
+        type: string
+      - name: areasIntro
+        type: string
+      - name: areas
+        type: string
+        list: true
+      - name: initiativesTitle
+        type: string
+      - name: initiativesIntro
+        type: string
+      - name: newsTitle
+        type: string
+      - name: newsIntro
+        type: string
+      - name: resourcesTitle
+        type: string
+      - name: resourcesIntro
+        type: string
+      - name: partnersTitle
+        type: string
+      - name: partnersText
+        type: string
+      - name: supportTitle
+        type: string
+      - name: supportText
+        type: string
+      - name: contactTitle
+        type: string
+      - name: contactText
+        type: string
+      - name: footer
+        type: string
+
+  - name: haitian-creole-content
+    label: Haitian Creole Content
+    type: file
+    path: data/ht.json
+    fields:
+      - name: siteName
+        type: string
+      - name: tagline
+        type: string
+      - name: nav
+        type: object
+        fields:
+          - name: home
+            type: string
+          - name: about
+            type: string
+          - name: areas
+            type: string
+          - name: initiatives
+            type: string
+          - name: news
+            type: string
+          - name: resources
+            type: string
+          - name: partners
+            type: string
+          - name: support
+            type: string
+          - name: contact
+            type: string
+      - name: heroEyebrow
+        type: string
+      - name: heroTitle
+        type: string
+      - name: heroText
+        type: string
+      - name: ctaPrimary
+        type: string
+      - name: ctaSecondary
+        type: string
+      - name: aboutTitle
+        type: string
+      - name: aboutText
+        type: string
+      - name: missionTitle
+        type: string
+      - name: missionText
+        type: string
+      - name: areasTitle
+        type: string
+      - name: areasIntro
+        type: string
+      - name: areas
+        type: string
+        list: true
+      - name: initiativesTitle
+        type: string
+      - name: initiativesIntro
+        type: string
+      - name: newsTitle
+        type: string
+      - name: newsIntro
+        type: string
+      - name: resourcesTitle
+        type: string
+      - name: resourcesIntro
+        type: string
+      - name: partnersTitle
+        type: string
+      - name: partnersText
+        type: string
+      - name: supportTitle
+        type: string
+      - name: supportText
+        type: string
+      - name: contactTitle
+        type: string
+      - name: contactText
+        type: string
+      - name: footer
+        type: string
+
+  - name: english-content
+    label: English Content
+    type: file
+    path: data/en.json
+
+  - name: french-content
+    label: French Content
+    type: file
+    path: data/fr.json
