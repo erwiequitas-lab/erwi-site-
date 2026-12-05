@@ -4,4 +4,22 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}/* Amélioration de la lisibilité de l'accueil */
+.hero h1 {
+  color: #ffffff !important;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.45);
+}
+
+.hero p {
+  color: #ffffff !important;
+  text-shadow: 0 1px 5px rgba(0,0,0,0.6);
+}
+
+.hero .eyebrow {
+  color: #ff887d !important;
+}
+
+.hero .btn-secondary {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
 }
