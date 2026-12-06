@@ -47,11 +47,11 @@
 }/* Ajustement du logo officiel ERWI */
 .hero-art .hero-logo {
   display: block;
-  width: 180px;
+  width: 110px;
   max-width: 48vw;
   height: auto;
   object-fit: contain;
-  margin: 0 auto 20px;
+  margin: 0 auto 12px;
   position: relative;
   z-index: 3;
 }
