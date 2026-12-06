@@ -387,3 +387,6 @@
     width: 10px;
   }
 }
+.hero-shape {
+  display: none !important;
+}
