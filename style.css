@@ -44,7 +44,7 @@
 .hero-copy .btn.outline {
   color: #ffffff !important;
   border-color: #ffffff !important;
-/* Ajustement du logo officiel ERWI */
+}/* Ajustement du logo officiel ERWI */
 .hero-art {
   display: flex;
   flex-direction: column;
