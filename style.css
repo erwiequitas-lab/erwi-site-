@@ -305,3 +305,85 @@
   background: #ffffff;
   border: 1px solid #dddddd;
 }
+/* En-tête officiel ERWI */
+.header .nav-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.header .brand-logo {
+  display: block;
+  width: 64px !important;
+  height: 64px !important;
+  max-width: 64px !important;
+  object-fit: contain;
+  flex: 0 0 64px;
+}
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand-name strong {
+  color: #24458f;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.brand-color-bars {
+  display: flex;
+  gap: 3px;
+}
+
+.brand-color-bars i {
+  display: block;
+  width: 13px;
+  height: 5px;
+}
+
+.brand-color-bars i:nth-child(1),
+.brand-color-bars i:nth-child(5) {
+  background: #55c5e8;
+}
+
+.brand-color-bars i:nth-child(2),
+.brand-color-bars i:nth-child(4) {
+  background: #f3a8c5;
+}
+
+.brand-color-bars i:nth-child(3) {
+  background: #ffffff;
+  border: 1px solid #cccccc;
+}
+
+@media (max-width: 760px) {
+  .header .nav-wrap {
+    gap: 6px;
+  }
+
+  .header .brand-logo {
+    width: 52px !important;
+    height: 52px !important;
+    max-width: 52px !important;
+    flex-basis: 52px;
+  }
+
+  .brand-name strong {
+    font-size: 27px;
+  }
+
+  .brand-color-bars i {
+    width: 10px;
+  }
+}
