@@ -71,12 +71,6 @@
 .hero-art .art-caption {
   display: none;
 }
-.brand-logo {
-  display: block;
-  width: 90px;
-  height: 90px;
-  object-fit: contain;
-}
 /* Logo ERWI dans l'en-tête */
 .header .brand {
   display: flex;
@@ -88,8 +82,8 @@
 
 .header .brand-logo {
   display: block;
-  width: 55px;
-  height: 55px;
-  max-width: 55px;
+  width: 55px !important;
+  height: 55px !important;
+  max-width: 55px !important;
   object-fit: contain;
 }
