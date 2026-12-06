@@ -77,3 +77,19 @@
   height: 90px;
   object-fit: contain;
 }
+/* Logo ERWI dans l'en-tête */
+.header .brand {
+  display: flex;
+  align-items: center;
+  width: auto;
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.header .brand-logo {
+  display: block;
+  width: 55px;
+  height: 55px;
+  max-width: 55px;
+  object-fit: contain;
+}
