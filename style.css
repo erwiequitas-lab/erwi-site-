@@ -253,3 +253,55 @@
     font-size: 9px !important;
   }
 }
+/* En-tête officiel ERWI */
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header .brand-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand-name strong {
+  color: #24458f;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.brand-color-bars {
+  display: flex;
+  gap: 3px;
+}
+
+.brand-color-bars i {
+  display: block;
+  width: 15px;
+  height: 5px;
+}
+
+.brand-color-bars i:nth-child(1),
+.brand-color-bars i:nth-child(5) {
+  background: #55c5e8;
+}
+
+.brand-color-bars i:nth-child(2),
+.brand-color-bars i:nth-child(4) {
+  background: #f3a8c5;
+}
+
+.brand-color-bars i:nth-child(3) {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+}
