@@ -208,3 +208,48 @@
     padding: 7px 3px;
   }
 }
+/* CORRECTION DU LOGO SUR MOBILE */
+.header .nav-wrap {
+  width: calc(100% - 20px) !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow: hidden;
+}
+
+.header .brand {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: 55% !important;
+}
+
+.header .brand-logo {
+  width: 52px !important;
+  height: 58px !important;
+  max-width: 52px !important;
+  flex: 0 0 52px !important;
+  object-fit: contain !important;
+}
+
+.header .brand-name {
+  min-width: 0 !important;
+  overflow-wrap: anywhere;
+}
+
+.header .brand-name small {
+  font-size: 7px !important;
+}
+
+@media (max-width: 760px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .header .nav-wrap {
+    gap: 4px !important;
+  }
+
+  .languages button {
+    padding: 6px 3px !important;
+    font-size: 9px !important;
+  }
+}
