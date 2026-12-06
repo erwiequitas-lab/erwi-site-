@@ -6,14 +6,11 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <a class="skip" href="#main">Aller au contenu</a>
-<a class="brand" href="#home" aria-label="ERWI accueil">
-<img class="brand-logo" src="uploads/erwi-logo-symbole-complet.png" alt="Logo ERWI">
-<span class="brand-name">
-<strong>ERWI</strong>
-<small>Engagement pour le Respect et le Bien-être Inclusif</small>
-<span class="brand-color-bars"><i></i><i></i><i></i><i></i></span>
-</span>
-</a>
+<header class="header"><div class="wrap nav-wrap"><a class="brand" href="#home" aria-label="ERWI accueil"><span class="brand-mark">E</span><span>ERWI<small>Respect · Dignité · Inclusion</small></span></a>
+<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav id="nav" class="nav"></nav>
+<div class="languages" aria-label="Choisir la langue"><button data-lang="fr">FR</button><button data-lang="ht">KRE</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
+<main id="main">
+<section class="hero" id="home"><div class="hero-shape"></div><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow" id="heroEyebrow"></p><h1 id="heroTitle"></h1><p class="hero-text" id="heroText"></p><div class="actions"><a class="btn primary" href="#about" id="ctaPrimary"></a><a class="btn outline" href="#contact" id="ctaSecondary"></a></div></div><div class="hero-art" aria-label="Motif graphique ERWI"><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div><div class="art-word">ERWI<span>✳</span></div><div class="art-caption">HAÏTI · LGBTQIA+ · TRANSFÉMINISME</div></div></div></section>
 <section class="intro section" id="about"><div class="wrap two-col"><div><p class="eyebrow">ERWI</p><h2 id="aboutTitle"></h2></div><div><p class="lead" id="aboutText"></p><div class="mission"><h3 id="missionTitle"></h3><p id="missionText"></p></div></div></div></section>
 <section class="areas section" id="areas"><div class="wrap"><div class="section-head"><p class="eyebrow">NOS ENGAGEMENTS</p><h2 id="areasTitle"></h2><p id="areasIntro"></p></div><div class="area-grid" id="areaGrid"></div></div></section>
 <section class="initiatives section" id="initiatives"><div class="wrap"><div class="section-head"><p class="eyebrow">AGIR ET CRÉER</p><h2 id="initiativesTitle"></h2><p id="initiativesIntro"></p></div><div class="initiative-grid" id="initiativeGrid"></div></div></section>
