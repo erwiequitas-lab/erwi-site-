@@ -23,3 +23,25 @@
   color: #ffffff !important;
   border-color: #ffffff !important;
 }
+.hero-copy,
+.hero-copy h1,
+.hero-copy .hero-text,
+.hero-copy .eyebrow {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.hero-copy h1,
+.hero-copy .hero-text {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.hero-copy .eyebrow {
+  color: #ff887d !important;
+}
+
+.hero-copy .btn.outline {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
